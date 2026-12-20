@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const next=(i,n)=>(i+1)%n;assert.equal(next(0,8),1);assert.equal(next(7,8),0);console.log('Tests passed');
